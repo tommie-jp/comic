@@ -7,7 +7,9 @@ AI を使って作るコミックの公開リポジトリ。
 
 ## このリポジトリの構成
 
-- [README.md](README.md) — 概要
+- [README.md](README.md) — 概要と一覧
+- [index.html](index.html) — GitHub Pages の一覧ページ (`main` の直下から公開。`.nojekyll` で Jekyll を止める)
+- `comic-01/NNN/` — 学習コミック No.NNN。`ja` / `en` が原寸、`*-thumb.webp` が一覧用の縮小版 (幅 480px)
 
 ## 運用ルール
 

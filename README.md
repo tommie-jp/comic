@@ -7,11 +7,11 @@ AI を使って作る学習コミックの公開リポジトリ。
 
 | No. | 題 | 日本語 | English |
 | --- | --- | --- | --- |
-| 003 | APPLE創業前夜：DTMFとジョブズ＆ウォズ | [ja.png](comic-01/003/ja.png) | [en.png](comic-01/003/en.png) |
-| 002 | NVIDIAの歴史 番外編：創業者と「議決権」のはなし | [ja.png](comic-01/002/ja.png) | [en.png](comic-01/002/en.png) |
-| 001 | NVIDIAの歴史 | [ja.jpg](comic-01/001/ja.jpg) | [en.jpg](comic-01/001/en.jpg) |
+| 003 | APPLE創業前夜：DTMFとジョブズ＆ウォズ | [p01_ja.png](comic-01/003/p01_ja.png) | [p01_en.png](comic-01/003/p01_en.png) |
+| 002 | NVIDIAの歴史 番外編：創業者と「議決権」のはなし | [p01_ja.png](comic-01/002/p01_ja.png) | [p01_en.png](comic-01/002/p01_en.png) |
+| 001 | NVIDIAの歴史 | [p01_ja.jpg](comic-01/001/p01_ja.jpg) | [p01_en.jpg](comic-01/001/p01_en.jpg) |
 
-`*-thumb.webp` は一覧ページ用の縮小版。
+`pNN_ja` / `pNN_en` の `NN` はページ番号 (2 桁)。`*-thumb.webp` は一覧ページ用の縮小版。
 
 ## 出典
 

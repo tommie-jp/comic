@@ -1,0 +1,16 @@
+# CLAUDE.md
+
+AI を使って作るコミックの公開リポジトリ。
+
+**公開リポジトリ**。機密情報・他の private プロジェクトの名前・個人的な判断の経緯は書かない
+(それらは親の非公開ワークスペースに置く)。
+
+## このリポジトリの構成
+
+- [README.md](README.md) — 概要
+
+## 運用ルール
+
+1. **マージは fast-forward のみ**: 作業ブランチを切ってコミットし、`git merge --ff-only` で main に取り込む
+2. **コミットは conventional commits 形式** (`feat:` / `fix:` / `docs:` / `chore:` など)
+3. **Markdown は lint を通す**: `npx markdownlint-cli '**/*.md' --ignore node_modules`

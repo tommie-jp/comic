@@ -20,3 +20,12 @@ No.003 の ⑥ の写真は
 by Maksym Kozlenko, Wikimedia Commons,
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ja)。
 No.003 の 2 枚も CC BY-SA 4.0 で提供する。
+
+## ライセンス
+
+| No. | ライセンス |
+| --- | --- |
+| 001・002 | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.ja) |
+| 003 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ja) (写真のライセンスに合わせる) |
+
+転載するときは「tommie.jp」と出典のページを書く。

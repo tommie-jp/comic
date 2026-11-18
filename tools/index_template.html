@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>学習コミック | tommie.jp</title>
+<meta name="description" content="AI を使って作る学習コミックの一覧。日本語版と英語版。">
+<style>
+  :root {
+    --bg: #fbf7ef;
+    --card: #ffffff;
+    --text: #2b2622;
+    --muted: #6b625a;
+    --line: #e6ddd0;
+    --accent: #b5452f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1c1a18;
+      --card: #262320;
+      --text: #ece6de;
+      --muted: #a89e93;
+      --line: #3a3530;
+      --accent: #e98b6f;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif;
+    line-height: 1.7;
+  }
+  header, main, footer { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
+  header { padding-top: 40px; padding-bottom: 8px; }
+  h1 { margin: 0; font-size: 1.8rem; }
+  header p { margin: 4px 0 0; color: var(--muted); }
+  section {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 20px;
+    margin: 24px 0;
+  }
+  .no { color: var(--accent); font-weight: 700; font-size: 0.9rem; margin: 0; }
+  h2 { margin: 2px 0 0; font-size: 1.3rem; }
+  .en-title { margin: 0; color: var(--muted); font-size: 0.95rem; }
+  .pages { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 16px; }
+  figure { margin: 0; flex: 1 1 220px; max-width: 320px; }
+  figure a { display: block; }
+  figure img {
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    display: block;
+  }
+  figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 4px; }
+  .credit { font-size: 0.85rem; color: var(--muted); margin: 16px 0 0; }
+  a { color: var(--accent); }
+  footer { padding-bottom: 40px; font-size: 0.85rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <h1>学習コミック</h1>
+  <p>Learning Comics — 日本語版と英語版。絵をクリックすると原寸で開きます。</p>
+</header>
+
+<main>
+{{sections}}
+</main>
+
+<footer>
+  <p>© tommie.jp ・ イラストは ChatGPT で生成し、文字を後から載せた。</p>
+  <p>ライセンスは回ごとに書いた。転載するときは「tommie.jp」と出典のページを書いてください。</p>
+</footer>
+</body>
+</html>

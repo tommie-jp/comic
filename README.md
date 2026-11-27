@@ -9,6 +9,7 @@ AI を使って作る学習コミックの公開リポジトリ。
 
 | No. | 題 | 日本語 | English | ライセンス |
 | --- | --- | --- | --- | --- |
+| 004 | コンピュータオセロの歴史：自作CPUで打つ前に知りたい「読み」と「評価」 | [p01](comic-01/004/p01_ja.png) | - | [CC BY-NC 4.0](<https://creativecommons.org/licenses/by-nc/4.0/deed.ja>) |
 | 003 | APPLE創業前夜：DTMFとジョブズ＆ウォズ | [p01](comic-01/003/p01_ja.png) | [p01](comic-01/003/p01_en.png) | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/deed.ja>) |
 | 002 | NVIDIAの歴史 番外編：創業者と「議決権」のはなし | [p01](comic-01/002/p01_ja.png) | [p01](comic-01/002/p01_en.png) | [CC BY-NC 4.0](<https://creativecommons.org/licenses/by-nc/4.0/deed.ja>) |
 | 001 | NVIDIAの歴史 | [p01](comic-01/001/p01_ja.jpg) | [p01](comic-01/001/p01_en.jpg) | [CC BY-NC 4.0](<https://creativecommons.org/licenses/by-nc/4.0/deed.ja>) |
